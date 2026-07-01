@@ -1,0 +1,1552 @@
+canonical_identifier: bkk:krp/KR6v0615/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0615/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中國禪宗史
+  identifiers:
+    krp: KR6v0615
+    cbeta: Y40n0038
+    cbeta_old_id: Y40n0038
+    authorityid: CA0008357
+    json_key: Y0038
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y40/Y40n0038.xml
+    old_id: Y40n0038
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0615_001-Y.yaml, hash: 'sha256:ffd227b08256dc410d9dcb2cae048658754b049f246d99b1fd5f9a540fcfe529'}
+  - {seq: 2, filename: KR6v0615_002-Y.yaml, hash: 'sha256:aca08998617331ab31fb286ac2674ce8f5c4d819df85a3ec05514ce732645ee5'}
+  - {seq: 3, filename: KR6v0615_003-Y.yaml, hash: 'sha256:f05783f1deb0332954e4910daeed0c7bd5df718af9bdd87684fe18187de37202'}
+  - {seq: 4, filename: KR6v0615_004-Y.yaml, hash: 'sha256:0c2b3cb601c7b19ba18985a0d863d76464a05a86326b70e3f7951c8fe7d6f48b'}
+  - {seq: 5, filename: KR6v0615_005-Y.yaml, hash: 'sha256:ca6ec11bcd8c12af95d5ca6198bf74ef2545f153700b863d87f235762ccd5683'}
+  - {seq: 6, filename: KR6v0615_006-Y.yaml, hash: 'sha256:19af86b5195b46cb7858c933cfc8f99628c085e191d60074ac50ced35ad6f7ec'}
+  - {seq: 7, filename: KR6v0615_007-Y.yaml, hash: 'sha256:3a616e7f0edfe78120c76a71a1a4fdbff73ad4b43bb51c17b5dd229e07f29d2e'}
+  - {seq: 8, filename: KR6v0615_008-Y.yaml, hash: 'sha256:a21fe1394922f3ec49a85bca5b49b99f1d5a66b4c80e78503d61d89ffd4beacc'}
+  - {seq: 9, filename: KR6v0615_009-Y.yaml, hash: 'sha256:2248a948a2d7259739c8e989e8cdd7e647836ce0f7984ea9c78de8f270920de1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0615_001-Y.markers.yaml, hash: 'sha256:fe372423284665ac2698bce94cd8ca0b677964f33cf9c826cab32412a6fb5064'}
+  - {seq: 2, role: markers, filename: assets/KR6v0615_002-Y.markers.yaml, hash: 'sha256:2d1475174358f637b7f1d73de4c6b29437cbb1181b83bc25b99a5331ed603573'}
+  - {seq: 3, role: markers, filename: assets/KR6v0615_003-Y.markers.yaml, hash: 'sha256:64acf0b716f25b83df43bfef5ca5cc4dfb3dadf1144d330b7527138179e3f1fb'}
+  - {seq: 4, role: markers, filename: assets/KR6v0615_004-Y.markers.yaml, hash: 'sha256:106ec02807086ad23888c8027e44e4866aeb9f2be73dfec5af0347dea7dbbd9e'}
+  - {seq: 5, role: markers, filename: assets/KR6v0615_005-Y.markers.yaml, hash: 'sha256:40dfae3805d15645342ce9a6ac23ccfe6f3a0961667166656dfff2e2663f67d6'}
+  - {seq: 6, role: markers, filename: assets/KR6v0615_006-Y.markers.yaml, hash: 'sha256:5061c581ad9d83e332101a58fe2c0546cf87c057d8a78eaa92e85279d76fd022'}
+  - {seq: 7, role: markers, filename: assets/KR6v0615_007-Y.markers.yaml, hash: 'sha256:b01005ce0ae66ffb10eef7368e31d9548ee41aa3b07ff031bb4afa1eb3b28150'}
+  - {seq: 8, role: markers, filename: assets/KR6v0615_008-Y.markers.yaml, hash: 'sha256:3191da87b86e92d6d397022c0bade215d7b63a04e0a2f8af5822fef703957a2f'}
+  - {seq: 9, role: markers, filename: assets/KR6v0615_009-Y.markers.yaml, hash: 'sha256:c78689249a535ad5d6420c530f4c347cdbfd9306f534bb2b63ef85b0d1824796'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 20108
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-2
+    span:
+    - body
+    - 4644
+    - 4644
+  label: 第一章　菩提達摩之禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-3
+    span:
+    - body
+    - 4653
+    - 4653
+  label: 第一節　達摩傳與達摩論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-4
+    span:
+    - body
+    - 4663
+    - 4663
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-5
+    span:
+    - body
+    - 4798
+    - 4798
+  label: 達摩及其傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-6
+    span:
+    - body
+    - 7511
+    - 7511
+  label: 達摩論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-7
+    span:
+    - body
+    - 10304
+    - 10304
+  label: 第二節　達摩與楞伽經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-8
+    span:
+    - body
+    - 10313
+    - 10313
+  label: 楞伽禪的傳承
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-9
+    span:
+    - body
+    - 10987
+    - 10987
+  label: 達摩與求那跋陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-10
+    span:
+    - body
+    - 12472
+    - 12472
+  label: 楞伽與如來藏說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-11
+    span:
+    - body
+    - 14689
+    - 14689
+  label: 第三節　達摩門下的傳弘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-12
+    span:
+    - body
+    - 14699
+    - 14699
+  label: 達摩禪的傳承者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-13
+    span:
+    - body
+    - 16307
+    - 16307
+  label: 慧可門下的分化
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0615_Y_001-mulu-14
+    span:
+    - body
+    - 18274
+    - 18274
+  label: 道宣所見的達摩禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-juan-start
+    span:
+    - body
+    - 0
+    - 18970
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第二章　雙峯與東山法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一節　達摩禪的新時代
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-3
+    span:
+    - body
+    - 20
+    - 20
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-4
+    span:
+    - body
+    - 379
+    - 379
+  label: 時地適宜於達摩禪的開展
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-5
+    span:
+    - body
+    - 1952
+    - 1952
+  label: 黃梅的門庭施設
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-6
+    span:
+    - body
+    - 2773
+    - 2773
+  label: 第二節　道信與入道方便
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-7
+    span:
+    - body
+    - 2783
+    - 2783
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-8
+    span:
+    - body
+    - 2844
+    - 2844
+  label: 道信傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-9
+    span:
+    - body
+    - 5400
+    - 5400
+  label: 道信禪門的綱領
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-10
+    span:
+    - body
+    - 7857
+    - 7857
+  label: 一行三昧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-11
+    span:
+    - body
+    - 9358
+    - 9358
+  label: 入道安心要方便
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-12
+    span:
+    - body
+    - 13457
+    - 13457
+  label: 第三節　弘忍東山法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-13
+    span:
+    - body
+    - 13466
+    - 13466
+  label: 弘忍傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-14
+    span:
+    - body
+    - 13882
+    - 13882
+  label: 東山法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-15
+    span:
+    - body
+    - 15420
+    - 15420
+  label: 修心要論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0615_Y_002-mulu-16
+    span:
+    - body
+    - 17472
+    - 17472
+  label: 弘忍的十大弟子
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-juan-start
+    span:
+    - body
+    - 0
+    - 18399
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三章　牛頭宗之興起
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　甚麼是南宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-4
+    span:
+    - body
+    - 145
+    - 145
+  label: 「南宗」的意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-5
+    span:
+    - body
+    - 1732
+    - 1732
+  label: 南宗與南中國精神
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-6
+    span:
+    - body
+    - 4379
+    - 4379
+  label: 第二節　牛頭宗成立的意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-7
+    span:
+    - body
+    - 4390
+    - 4390
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-8
+    span:
+    - body
+    - 4450
+    - 4450
+  label: 牛頭六祖的傳承
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-9
+    span:
+    - body
+    - 7280
+    - 7280
+  label: 牛頭宗的形成
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-10
+    span:
+    - body
+    - 11483
+    - 11483
+  label: 第三節　牛頭法融的禪學
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-11
+    span:
+    - body
+    - 11493
+    - 11493
+  label: 有關法融的作品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0615_Y_003-mulu-12
+    span:
+    - body
+    - 13069
+    - 13069
+  label: 牛頭禪的根本思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-juan-start
+    span:
+    - body
+    - 0
+    - 17861
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四章　東山法門之弘布
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一節　東山宗分頭弘布
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-3
+    span:
+    - body
+    - 20
+    - 20
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-4
+    span:
+    - body
+    - 184
+    - 184
+  label: 慧能的摩訶般若波羅蜜與無相戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-5
+    span:
+    - body
+    - 2666
+    - 2666
+  label: 神秀的五方便
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-6
+    span:
+    - body
+    - 9323
+    - 9323
+  label: 淨眾的三句用心
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-7
+    span:
+    - body
+    - 10363
+    - 10363
+  label: 宣什的傳香念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-8
+    span:
+    - body
+    - 11069
+    - 11069
+  label: 第二節　東山門下的種種相
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-9
+    span:
+    - body
+    - 11080
+    - 11080
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-10
+    span:
+    - body
+    - 11125
+    - 11125
+  label: 戒與禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-11
+    span:
+    - body
+    - 11661
+    - 11661
+  label: 金剛經與起信論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-12
+    span:
+    - body
+    - 13996
+    - 13996
+  label: 一行三昧與禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-13
+    span:
+    - body
+    - 14709
+    - 14709
+  label: 念佛淨心與淨心念摩訶般若
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0615_Y_004-mulu-14
+    span:
+    - body
+    - 15918
+    - 15918
+  label: 指事問義與就事通經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-juan-start
+    span:
+    - body
+    - 0
+    - 26257
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五章　曹溪慧能大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　慧能年代考
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-4
+    span:
+    - body
+    - 138
+    - 138
+  label: 生卒年代
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-5
+    span:
+    - body
+    - 704
+    - 704
+  label: 得法與出家開法的年代
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-6
+    span:
+    - body
+    - 5306
+    - 5306
+  label: 第二節　從誕生到黃梅得法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-7
+    span:
+    - body
+    - 5317
+    - 5317
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-8
+    span:
+    - body
+    - 5490
+    - 5490
+  label: 早年事跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-9
+    span:
+    - body
+    - 7179
+    - 7179
+  label: 不識字
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-10
+    span:
+    - body
+    - 7956
+    - 7956
+  label: 付法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-11
+    span:
+    - body
+    - 11506
+    - 11506
+  label: 傳衣
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-12
+    span:
+    - body
+    - 12971
+    - 12971
+  label: 作偈呈心
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-13
+    span:
+    - body
+    - 15040
+    - 15040
+  label: 第三節　南歸與出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-14
+    span:
+    - body
+    - 15048
+    - 15048
+  label: 大庾嶺奪法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-15
+    span:
+    - body
+    - 16023
+    - 16023
+  label: 五年法難
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-16
+    span:
+    - body
+    - 16915
+    - 16915
+  label: 出家與受戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-17
+    span:
+    - body
+    - 17682
+    - 17682
+  label: 第四節　行化四十餘年
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-18
+    span:
+    - body
+    - 17691
+    - 17691
+  label: 從廣州到韶州
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-19
+    span:
+    - body
+    - 19089
+    - 19089
+  label: 德音遠播
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-20
+    span:
+    - body
+    - 20269
+    - 20269
+  label: 第五節　入滅前後
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-21
+    span:
+    - body
+    - 20276
+    - 20276
+  label: 末後的教誡
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-22
+    span:
+    - body
+    - 21989
+    - 21989
+  label: 入滅
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-23
+    span:
+    - body
+    - 22528
+    - 22528
+  label: 弟子的到處弘化
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0615_Y_005-mulu-24
+    span:
+    - body
+    - 25112
+    - 25112
+  label: 南北對抗中的插曲
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-juan-start
+    span:
+    - body
+    - 0
+    - 18240
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六章　壇經之成立及其演變
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　壇經的主體部分
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-3
+    span:
+    - body
+    - 22
+    - 22
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-4
+    span:
+    - body
+    - 422
+    - 422
+  label: 東山門下的開法傳禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-5
+    span:
+    - body
+    - 1978
+    - 1978
+  label: 壇經的原始部分
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-6
+    span:
+    - body
+    - 3721
+    - 3721
+  label: 第二節　燉煌本壇經的成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-7
+    span:
+    - body
+    - 3732
+    - 3732
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-8
+    span:
+    - body
+    - 3899
+    - 3899
+  label: 荷澤門下的壇經傳宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-9
+    span:
+    - body
+    - 8733
+    - 8733
+  label: 南方宗旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-10
+    span:
+    - body
+    - 11993
+    - 11993
+  label: 壇經的初期流變
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-11
+    span:
+    - body
+    - 14640
+    - 14640
+  label: 第三節　壇經的變化
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-12
+    span:
+    - body
+    - 14648
+    - 14648
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-13
+    span:
+    - body
+    - 14729
+    - 14729
+  label: 組織與內容的變化
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0615_Y_006-mulu-14
+    span:
+    - body
+    - 17130
+    - 17130
+  label: 名稱的變化
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-juan-start
+    span:
+    - body
+    - 0
+    - 14869
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七章　荷澤神會與南宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一節　神會的一生
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-3
+    span:
+    - body
+    - 18
+    - 18
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-4
+    span:
+    - body
+    - 242
+    - 242
+  label: 生卒年齡考
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-5
+    span:
+    - body
+    - 1363
+    - 1363
+  label: 參學生涯
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-6
+    span:
+    - body
+    - 3793
+    - 3793
+  label: 南宗頓教的傳布
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-7
+    span:
+    - body
+    - 6123
+    - 6123
+  label: 為法的挫折與成功
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-8
+    span:
+    - body
+    - 7821
+    - 7821
+  label: 第二節　有關神會的著作
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-9
+    span:
+    - body
+    - 7831
+    - 7831
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-10
+    span:
+    - body
+    - 8056
+    - 8056
+  label: 南陽和上頓教解脫禪門直了性壇語
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-11
+    span:
+    - body
+    - 8720
+    - 8720
+  label: 菩提達摩南宗定是非論
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-12
+    span:
+    - body
+    - 11181
+    - 11181
+  label: 南陽和上問答雜徵義
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-13
+    span:
+    - body
+    - 11947
+    - 11947
+  label: 頓悟無生般若頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0615_Y_007-mulu-14
+    span:
+    - body
+    - 12245
+    - 12245
+  label: 第三節　南頓北漸
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-juan-start
+    span:
+    - body
+    - 0
+    - 28250
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八章　曹溪禪之開展
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　曹溪流派
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-3
+    span:
+    - body
+    - 16
+    - 16
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-4
+    span:
+    - body
+    - 107
+    - 107
+  label: 中原的荷澤宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-5
+    span:
+    - body
+    - 328
+    - 328
+  label: 江南的洪州宗與石頭宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-6
+    span:
+    - body
+    - 2574
+    - 2574
+  label: 劍南的保唐宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-7
+    span:
+    - body
+    - 3280
+    - 3280
+  label: 第二節　禪風的對立
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-8
+    span:
+    - body
+    - 3288
+    - 3288
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-9
+    span:
+    - body
+    - 3720
+    - 3720
+  label: 直說與巧說
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-10
+    span:
+    - body
+    - 4327
+    - 4327
+  label: 隨相與破相
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-11
+    span:
+    - body
+    - 5302
+    - 5302
+  label: 尊教與慢教
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-12
+    span:
+    - body
+    - 10815
+    - 10815
+  label: 重定與輕定
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-13
+    span:
+    - body
+    - 13493
+    - 13493
+  label: 第三節　南宗頓教的中心問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-14
+    span:
+    - body
+    - 13505
+    - 13505
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-15
+    span:
+    - body
+    - 13537
+    - 13537
+  label: 壇經（燉煌本）的中心思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-16
+    span:
+    - body
+    - 16859
+    - 16859
+  label: 荷澤宗所傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-17
+    span:
+    - body
+    - 20394
+    - 20394
+  label: 保唐的禪學
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-18
+    span:
+    - body
+    - 21081
+    - 21081
+  label: 洪州（石頭）所傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-19
+    span:
+    - body
+    - 24833
+    - 24833
+  label: 第四節　曹溪的直指見性
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-20
+    span:
+    - body
+    - 24843
+    - 24843
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-21
+    span:
+    - body
+    - 24880
+    - 24880
+  label: 見性成佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0615_Y_008-mulu-22
+    span:
+    - body
+    - 26670
+    - 26670
+  label: 直指心傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-juan-start
+    span:
+    - body
+    - 0
+    - 16119
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九章　諸宗抗互與南宗統一
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　牛頭禪的蛻變
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-3
+    span:
+    - body
+    - 21
+    - 21
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-4
+    span:
+    - body
+    - 138
+    - 138
+  label: 牛頭禪的興盛
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-5
+    span:
+    - body
+    - 2362
+    - 2362
+  label: 遺則的佛窟學
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-6
+    span:
+    - body
+    - 5567
+    - 5567
+  label: 第二節　洪州宗與石頭宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-7
+    span:
+    - body
+    - 5577
+    - 5577
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-8
+    span:
+    - body
+    - 5731
+    - 5731
+  label: 禪者的見解
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-9
+    span:
+    - body
+    - 8959
+    - 8959
+  label: 禪者的風格
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-10
+    span:
+    - body
+    - 11164
+    - 11164
+  label: 第三節　從對立到南宗統一
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-11
+    span:
+    - body
+    - 11175
+    - 11175
+  label: 宗與宗的對立
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0615_Y_009-mulu-12
+    span:
+    - body
+    - 13318
+    - 13318
+  label: 眾流會歸於曹溪
+  type: mulu
+  level: 1
+hash: sha256:0fc9a0c754030e4d7d8a3c5021910c4fb6c41b0f339af7619932bca8f47c30c6
